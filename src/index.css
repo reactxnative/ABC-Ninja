@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pop-yellow: #FFCF40;
+  --color-pop-coral: #FF6B6B;
+  --color-pop-teal: #4ECDC4;
+  --color-pop-dark: #333333;
+  --font-sans: "Fredoka", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+/* Custom styling for preschool aesthetics */
+body {
+  background-color: #121214;
+  color: #333333;
+  font-family: var(--font-sans);
+  touch-action: manipulation;
+  overflow: hidden;
+}
+
+/* Comic styling assistants */
+.comic-border {
+  border: 4px solid #333333 !important;
+}
+
+.comic-shadow {
+  box-shadow: 6px 6px 0px 0px #333333 !important;
+}
+
+.comic-shadow-sm {
+  box-shadow: 4px 4px 0px 0px #333333 !important;
+}
+
+.comic-shadow-lg {
+  box-shadow: 8px 8px 0px 0px #333333 !important;
+}
+
+/* Scrollbar styling */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}

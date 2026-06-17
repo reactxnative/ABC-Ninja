@@ -1,0 +1,8 @@
+{
+  "name": "Remix: ABC Ninja",
+  "description": "An interactive alphabet learning game for kids. Slice letters, learn sounds, complete words, and practice tracing in a cartoon ninja theme!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
